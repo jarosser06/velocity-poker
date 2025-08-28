@@ -1,0 +1,78 @@
+settings:
+  captLocal:
+    paramsOnly: false
+  elseif:
+    skipBalanced: true
+  hugeParam:
+    sizeThreshold: 80
+  rangeExprCopy:
+    sizeThreshold: 512
+    skipTestFuncs: true
+  rangeValCopy:
+    sizeThreshold: 128
+    skipTestFuncs: true
+  tooManyResultsChecker:
+    maxResults: 5
+  truncateCmp:
+    skipArchDependent: true
+  underef:
+    skipRecvDeref: true
+  unnamedResult:
+    checkExported: true
+
+checkers:
+  # Enable additional checkers
+  - argOrder
+  - assignOp
+  - badCall
+  - badCond
+  - badLock
+  - badRegexp
+  - builtinShadow
+  - captLocal
+  - caseOrder
+  - commentedOutCode
+  - defaultCaseOrder
+  - dupArg
+  - dupBranchBody
+  - dupCase
+  - dupSubExpr
+  - elseif
+  - flagDeref
+  - flagName
+  - hugeParam
+  - indexAlloc
+  - initClause
+  - mapKey
+  - nestingReduce
+  - newDeref
+  - nilValReturn
+  - offBy1
+  - paramTypeCombine
+  - ptrToRefParam
+  - rangeExprCopy
+  - rangeValCopy
+  - regexpMust
+  - singleCaseSwitch
+  - sloppyLen
+  - switchTrue
+  - typeSwitchVar
+  - underef
+  - unlabelStmt
+  - unslice
+  - valSwap
+  - wrapperFunc
+  - yodaStyleExpr
+
+  # Disable some noisy checkers
+  - appendAssign
+  - appendCombine
+  - equalFold
+  - exitAfterDefer
+  - filenameCase
+  - ifElseChain
+  - importShadow
+  - methodExprCall
+  - stringXbytes
+  - typeAssertChain
+  - unnamedResult
